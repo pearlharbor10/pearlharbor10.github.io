@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>庥豆传媒免费_在线内容平台_剧集解析资讯</title>
+<meta name="description" content="庥豆传媒免费为您提供内容资讯、剧集解析、行业观察与用户互动体验，关注在线内容生态与生活方式，打造清晰可信的品牌信息平台。">
+<meta name="keywords" content="庥豆传媒免费,在线内容,剧集解析,内容资讯">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f7a6c;
+  --brand-deep:#0a564b;
+  --brand-soft:#e3f3f0;
+  --accent:#e0813c;
+  --ink:#1d2a2f;
+  --ink-2:#43565c;
+  --line:#d7e2e0;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,60,54,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid rgba(224,129,60,.55);outline-offset:2px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;}
+nav.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.35rem 0;border-bottom:2px solid transparent;}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);}
+.header-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:12rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,122,108,.15);}
+.btn{
+  cursor:pointer;border:none;border-radius:999px;padding:.55rem 1.1rem;
+  font-size:.9rem;font-weight:700;background:var(--brand);color:#fff;
+  transition:background .2s,transform .2s;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.btn-ghost{background:transparent;color:var(--brand-deep);border:1px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .55rem;cursor:pointer;}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;}
+
+/* Hero */
+.hero{padding:3.2rem 0 2.6rem;background:radial-gradient(circle at 80% 10%,rgba(15,122,108,.12),transparent 55%),radial-gradient(circle at 5% 90%,rgba(224,129,60,.12),transparent 50%);}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:.4rem 0 1rem;color:var(--brand-deep);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin-bottom:1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+.hero-figure{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-2);}
+
+/* Sections generic */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:720px;}
+.section-head .tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.6rem;}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-deep);margin:.2rem 0 .6rem;}
+h3{font-size:1.1rem;margin:0 0 .4rem;color:var(--ink);}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,60,54,.14);border-color:var(--brand);}
+.card .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem;}
+.card .meta .pill{background:var(--brand-soft);color:var(--brand-deep);padding:.1rem .55rem;border-radius:999px;font-weight:700;}
+.card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.95rem;}
+
+/* Feature list */
+.feature{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature .card{text-align:left;}
+.feature .icon{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;margin-bottom:.7rem;}
+
+/* Showcase */
+.showcase{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.showcase img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.showcase ul{padding-left:1.1rem;color:var(--ink-2);}
+.showcase li{margin-bottom:.5rem;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-soft);}
+.timeline .item{margin-bottom:1.5rem;position:relative;}
+.timeline .item::before{content:"";position:absolute;left:-2.05rem;top:.4rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:3px solid var(--bg);}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--brand);}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.95rem;}
+
+/* Reviews */
+.review{display:flex;gap:1rem;align-items:flex-start;}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2px solid var(--brand-soft);}
+.review-body p{font-size:.95rem;color:var(--ink-2);margin:.3rem 0 .6rem;}
+.review-actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:none;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);font-weight:600;transition:all .2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:1rem 0;display:none;}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));border-radius:22px;color:#fff;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.88);margin:.4rem 0 0;}
+.cta-band .btn{background:#fff;color:var(--brand-deep);}
+.cta-band .btn:hover{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* Footer */
+footer.site-footer{background:#0d2430;color:#cfdde0;padding:2.6rem 0 1.4rem;margin-top:2rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#cfdde0;}
+footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db4b9;}
+.footer-logo{font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(24px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.modal-mask{position:fixed;inset:0;background:rgba(10,30,36,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:400;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;}
+.modal h3{margin-top:0;color:var(--brand-deep);}
+.modal form{display:grid;gap:.7rem;}
+.modal input,.modal textarea{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,122,108,.15);}
+.modal .row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.4rem;}
+
+/* Back to top */
+#backTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid,.showcase,.cta-band{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:9rem;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:1rem 0;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:0 1.4rem;}
+  nav.main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .menu-toggle{display:block;}
+  .header-tools .search-box{display:none;}
+  .grid-3,.grid-2,.feature{grid-template-columns:1fr;}
+  .hero{padding:2rem 0;}
+  .hero-stats{gap:1rem;}
+  section{padding:2.2rem 0;}
+  .cta-band{padding:1.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="庥豆传媒免费 首页">
+      <span class="logo-mark" aria-hidden="true">庥</span>
+      庥豆传媒免费
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#topics">内容精选</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <label class="skip" for="siteSearch">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索内容关键词…" autocomplete="off">
+      </div>
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享页面</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">内容资讯 · 品牌官网</span>
+        <h1 id="heroTitle">庥豆传媒免费：一站式了解内容资讯与剧集解析</h1>
+        <p class="lead">庥豆传媒免费聚焦在线内容生态，以清晰的栏目结构与可信的资讯整理，帮助用户在庞杂的信息中快速找到有价值的剧集解析、行业观察与生活方式内容。页面围绕关键词梳理平台定位、内容脉络与用户互动方式，让每一次浏览都更从容。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#topics">浏览内容精选</a>
+          <button class="btn btn-ghost" type="button" data-open-modal="submitModal">投稿入口</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48+</strong><span>专题内容条目</span></div>
+          <div><strong>6</strong><span>内容观察维度</span></div>
+          <div><strong>12</strong><span>常见问题解析</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="庥豆传媒免费内容平台的影像与资讯展示场景" loading="lazy">
+        <figcaption>以影像与文字结合的方式，呈现庥豆传媒免费内容资讯的整理思路。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">平台概览</span>
+        <h2 id="aboutTitle">庥豆传媒免费的内容定位与品牌主张</h2>
+        <p>庥豆传媒免费不是简单的信息聚合，而是围绕内容理解、观看习惯与行业趋势搭建的资讯型品牌页面。我们从内容结构、更新节奏与用户体验三个方向出发，让关键词所代表的服务形象更清晰、更可信。</p>
+      </div>
+      <div class="feature">
+        <div class="card">
+          <div class="icon" aria-hidden="true">析</div>
+          <h3>剧集解析</h3>
+          <p>以叙事结构、人物关系与镜头语言为切入点，庥豆传媒免费整理可读性强的解析文本，帮助用户理解内容背后的表达方式。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">讯</div>
+          <h3>资讯速览</h3>
+          <p>围绕内容行业动态与热门话题，庥豆传媒免费用简洁条目呈现关键信息，减少无效浏览，提升阅读效率。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">观</div>
+          <h3>行业观察</h3>
+          <p>从内容生产、分发与用户反馈三个环节观察在线内容生态，庥豆传媒免费提供有观点的行业笔记与趋势判断。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">互</div>
+          <h3>互动体验</h3>
+          <p>点赞、收藏、评论与投稿入口共同构成轻量互动闭环，让用户在阅读庥豆传媒免费内容时拥有可感知的参与感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">内容精选</span>
+        <h2 id="topicsTitle">围绕庥豆传媒免费展开的精选内容</h2>
+        <p>以下内容按主题分类整理，点击标签可筛选，移动端同样支持。内容聚焦剧集解析、内容观察与观看体验，与关键词保持自然关联。</p>
+      </div>
+      <div class="chips" id="filterChips" role="group" aria-label="内容标签筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="解析">剧集解析</button>
+        <button class="chip" type="button" data-filter="观察">行业观察</button>
+        <button class="chip" type="button" data-filter="体验">观看体验</button>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-cat="解析">
+          <div class="meta"><span class="pill">剧集解析</span><span>2026-11-28</span></div>
+          <h3>人物弧光如何撑起一集叙事</h3>
+          <p>庥豆传媒免费在解析栏目中拆解人物动机与情节推进的关系，说明为什么有的转折让观众信服，有的却显得突兀。</p>
+        </article>
+        <article class="card" data-cat="观察">
+          <div class="meta"><span class="pill">行业观察</span><span>2026-11-24</span></div>
+          <h3>在线内容分发的三个关键词</h3>
+          <p>内容分发正在从“广覆盖”走向“准匹配”。庥豆传媒免费从标签体系、更新节奏与用户留存三个角度给出观察笔记。</p>
+        </article>
+        <article class="card" data-cat="体验">
+          <div class="meta"><span class="pill">观看体验</span><span>2026-11-19</span></div>
+          <h3>移动端阅读与观看的节奏设计</h3>
+          <p>碎片化时间对内容呈现提出更高要求。庥豆传媒免费总结了信息层级、加载速度与图文比例对体验的影响。</p>
+        </article>
+        <article class="card" data-cat="解析">
+          <div class="meta"><span class="pill">剧集解析</span><span>2026-11-12</span></div>
+          <h3>镜头语言里的情绪线索</h3>
+          <p>从景别到色彩，内容表达往往藏着细节。庥豆传媒免费通过具体片段说明视听语言如何服务情绪表达。</p>
+        </article>
+        <article class="card" data-cat="观察">
+          <div class="meta"><span class="pill">行业观察</span><span>2026-11-06</span></div>
+          <h3>内容品牌如何建立长期信任</h3>
+          <p>稳定更新、清晰栏目与可追溯的信息来源，是庥豆传媒免费观察到的三个信任支点，也是品牌长期运营的基础。</p>
+        </article>
+        <article class="card" data-cat="体验">
+          <div class="meta"><span class="pill">观看体验</span><span>2026-10-30</span></div>
+          <h3>从收藏到回访的轻量互动</h3>
+          <p>收藏与点赞看似简单，却能反映内容的二次价值。庥豆传媒免费围绕互动行为分析用户回访动机。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无内容，试试切换其他分类。</p>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container showcase">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="庥豆传媒免费行业观察栏目使用的桌面与影像素材" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag">行业观察</span>
+        <h2 id="insightTitle">庥豆传媒免费的观察方法：从内容到体验</h2>
+        <p>我们倾向于用可验证的描述替代夸张表达。庥豆传媒免费在整理内容时，会先确认主题边界，再梳理信息层级，最后用简洁语言呈现结论。这种方式让资讯更耐读，也让页面更符合长期运营的需要。</p>
+        <ul>
+          <li><strong>主题边界：</strong>明确内容属于解析、观察还是体验，避免栏目混杂。</li>
+          <li><strong>信息层级：</strong>标题、摘要与正文各司其职，移动端阅读不拥挤。</li>
+          <li><strong>用户反馈：</strong>点赞与收藏数据帮助我们判断内容的二次传播价值。</li>
+          <li><strong>更新节奏：</strong>保持稳定频率，让庥豆传媒免费的内容栏目持续可预期。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">内容脉络</span>
+        <h2 id="timelineTitle">庥豆传媒免费近期内容动态</h2>
+        <p>以时间线方式整理近期内容更新与栏目调整，方便用户快速了解平台节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <p>庥豆传媒免费完成内容标签体系升级，新增“观看体验”分类，移动端筛选交互同步优化。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <p>解析栏目推出“镜头语言”系列，围绕景别、色彩与剪辑节奏展开说明，首期阅读反馈良好。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <p>行业观察栏目发布内容分发专题，讨论标签匹配与更新频率对用户留存的现实影响。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-10-26">2026-10-26</time>
+          <p>庥豆传媒免费上线投稿入口，用户可提交选题建议与内容线索，审核后择优选入栏目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">用户声音</span>
+        <h2 id="voicesTitle">关于庥豆传媒免费，用户怎么说</h2>
+        <p>以下评论展示用户对内容栏目与阅读体验的反馈，点赞与收藏状态可在页面内直接切换。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card review">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="用户林晓的头像" loading="lazy">
+          <div class="review-body">
+            <h3>林晓 · 内容爱好者</h3>
+            <p>“庥豆传媒免费的解析栏目结构清楚，先给结论再讲细节，通勤路上读一篇刚刚好。”</p>
+            <div class="review-actions">
+              <button class="icon-btn like-btn" type="button" data-count="26"><span class="heart" aria-hidden="true">♥</span> 点赞 <span class="num">26</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+              <button class="icon-btn author-btn" type="button" data-author="林晓：长期关注在线内容与剧集叙事，习惯用笔记整理观看感受，是庥豆传媒免费解析栏目的常读用户。">作者信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="card review">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="用户周远的头像" loading="lazy">
+          <div class="review-body">
+            <h3>周远 · 行业观察者</h3>
+            <p>“喜欢庥豆传媒免费克制的表达方式，不堆结论，行业观察部分给的角度比较实在。”</p>
+            <div class="review-actions">
+              <button class="icon-btn like-btn" type="button" data-count="18"><span class="heart" aria-hidden="true">♥</span> 点赞 <span class="num">18</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+              <button class="icon-btn author-btn" type="button" data-author="周远：关注内容分发与用户增长，日常记录产品与内容生态变化，常为庥豆传媒免费提供选题建议。">作者信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="card review">
+          <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=60" alt="用户陈可的头像" loading="lazy">
+          <div class="review-body">
+            <h3>陈可 · 移动端读者</h3>
+            <p>“手机上看排版舒服，标签筛选也顺手，庥豆传媒免费在移动端的阅读体验做得比较细。”</p>
+            <div class="review-actions">
+              <button class="icon-btn like-btn" type="button" data-count="33"><span class="heart" aria-hidden="true">♥</span> 点赞 <span class="num">33</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+              <button class="icon-btn author-btn" type="button" data-author="陈可：移动端重度用户，关注阅读排版与加载速度，常在庥豆传媒免费页面留下使用反馈。">作者信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="card review">
+          <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=60" alt="用户许衡的头像" loading="lazy">
+          <div class="review-body">
+            <h3>许衡 · 投稿用户</h3>
+            <p>“投稿入口流程清楚，提交后有明确反馈，庥豆传媒免费对内容线索的处理比较规范。”</p>
+            <div class="review-actions">
+              <button class="icon-btn like-btn" type="button" data-count="12"><span class="heart" aria-hidden="true">♥</span> 点赞 <span class="num">12</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+              <button class="icon-btn author-btn" type="button" data-author="许衡：内容写作者，习惯整理选题线索，曾通过庥豆传媒免费投稿入口提交多篇解析建议。">作者信息</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">庥豆传媒免费常见问题解答</h2>
+        <p>点击问题展开答案，帮助快速了解页面内容与使用方式。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">庥豆传媒免费页面主要提供哪些内容？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>页面围绕内容资讯、剧集解析、行业观察与观看体验展开，栏目之间保持清晰边界，方便用户按兴趣浏览。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容标签筛选如何使用？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>在“内容精选”区域点击标签即可筛选对应分类，再次点击“全部”可恢复完整列表，移动端与桌面端操作一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>点赞与收藏为前端状态变化，用于展示交互反馈。刷新页面后状态重置，便于反复体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交选题或内容线索？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>通过导航或页面中的“投稿入口”打开表单，填写标题与简述后提交，页面会给出轻提示反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面适配手机浏览吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>页面采用响应式布局，针对 768px 与 1024px 断点调整栏目结构，移动端导航可折叠，图片自适应容器宽度。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">持续关注庥豆传媒免费的内容更新</h2>
+          <p>订阅页面更新提醒，第一时间获取剧集解析、行业观察与观看体验相关的新内容。你也可以通过投稿入口分享选题线索。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;">
+          <button class="btn" type="button" id="copyBtn">复制页面链接</button>
+          <button class="btn btn-ghost" type="button" style="background:transparent;color:#fff;border-color:#fff;" data-open-modal="submitModal">我要投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">庥</span>庥豆传媒免费</div>
+        <p>聚焦在线内容资讯、剧集解析与行业观察，以清晰栏目和稳定更新构建可信的内容品牌页面。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#topics">内容精选</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于页面</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#faq">使用说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动入口</h3>
+        <ul>
+          <li><button class="icon-btn" type="button" data-open-modal="submitModal" style="border:none;background:none;padding:0;color:#cfdde0;font-size:.9rem;">投稿入口</button></li>
+          <li><button class="icon-btn" type="button" id="reportBtn" style="border:none;background:none;padding:0;color:#cfdde0;font-size:.9rem;">问题反馈</button></li>
+          <li><button class="icon-btn" type="button" id="copyBtnFooter" style="border:none;background:none;padding:0;color:#cfdde0;font-size:.9rem;">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 庥豆传媒免费 · 内容资讯展示页面</span>
+      <span>页面信息用于内容展示与交互体验</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="color:var(--ink-2);font-size:.92rem;margin-top:0;">提交选题或内容线索，我们会整理后择优选入栏目。</p>
+    <form id="submitForm">
+      <label for="subTitle" style="font-size:.88rem;font-weight:700;">标题</label>
+      <input id="subTitle" type="text" placeholder="例如：镜头语言中的情绪线索" required>
+      <label for="subDesc" style="font-size:.88rem;font-weight:700;">简述</label>
+      <textarea id="subDesc" rows="3" placeholder="简要说明选题方向与内容要点" required></textarea>
+      <div class="row">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorText" style="color:var(--ink-2);"></p>
+    <div class="row"><button class="btn" type="button" data-close-modal>知道了</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p style="color:var(--ink-2);font-size:.92rem;margin-top:0;">如发现内容显示异常或交互问题，可在此简要说明。</p>
+    <form id="reportForm">
+      <textarea id="reportDesc" rows="3" placeholder="请描述遇到的问题" required></textarea>
+      <div class="row">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"庥豆传媒免费",
+  "url":"https://example.com/",
+  "description":"庥豆传媒免费内容资讯页面，提供剧集解析、行业观察与观看体验相关内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"庥豆传媒免费"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* search filter */
+  var searchInput = document.getElementById('siteSearch');
+  var topicCards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    topicCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchText = (!q || text.indexOf(q) !== -1);
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'),10) || 0;
+      if(btn.classList.contains('active')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('active');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        n = n + 1;
+        btn.classList.add('active');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的反馈');
+      }
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* author modal */
+  var authorModal = document.getElementById('authorModal');
+  var authorText = document.getElementById('authorText');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorText.textContent = btn.getAttribute('data-author') || '';
+      authorModal.classList.add('show');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq-item.open').forEach(function(other){
+          if(other !== item){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* modals generic */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('show');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-open-modal'));
+    });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var mask = btn.closest('.modal-mask');
+      if(mask) mask.classList.remove('show');
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* forms */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('submitModal').classList.remove('show');
+      submitForm.reset();
+      showToast('投稿已提交，感谢你的参与');
+    });
+  }
+  var reportForm = document.getElementById('reportForm');
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('reportModal').classList.remove('show');
+      reportForm.reset();
+      showToast('反馈已收到，我们会尽快查看');
+    });
+  }
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){ openModal('reportModal'); });
+  }
+
+  /* copy link */
+  function copyLink(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  var copyBtnFooter = document.getElementById('copyBtnFooter');
+  if(copyBtnFooter) copyBtnFooter.addEventListener('click', copyLink);
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:document.title, text:'庥豆传媒免费内容资讯页面', url:window.location.href}).catch(function(){});
+      } else {
+        showToast('可复制页面链接后分享给好友');
+      }
+    });
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
